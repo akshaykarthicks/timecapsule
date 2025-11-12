@@ -1,0 +1,9 @@
+{
+  "title": "Features",
+  "pages": [
+    "authentication",
+    "capsules",
+    "dashboard",
+    "email"
+  ]
+}
